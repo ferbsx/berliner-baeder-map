@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:57:16.579Z",
+  "generatedAt": "2026-12-01T14:52:34.494Z",
   "source": "https://www.berlinerbaeder.de/oeffnungszeiten-auf-einem-blick/",
   "timezone": "Europe/Berlin",
   "dates": [
@@ -428,12 +428,7 @@
         },
         {
           "date": "2026-12-13",
-          "periods": [
-            {
-              "open": "10:00",
-              "close": "18:00"
-            }
-          ]
+          "periods": []
         },
         {
           "date": "2026-12-14",
@@ -3084,16 +3079,7 @@
         },
         {
           "date": "2026-12-07",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            },
-            {
-              "open": "16:00",
-              "close": "22:00"
-            }
-          ]
+          "periods": []
         },
         {
           "date": "2026-12-08",
@@ -3178,7 +3164,7 @@
           "periods": [
             {
               "open": "14:00",
-              "close": "20:00"
+              "close": "22:30"
             }
           ]
         },
@@ -3232,7 +3218,7 @@
           "periods": [
             {
               "open": "12:00",
-              "close": "20:30"
+              "close": "22:30"
             }
           ]
         },
@@ -3241,7 +3227,7 @@
           "periods": [
             {
               "open": "14:00",
-              "close": "20:00"
+              "close": "22:30"
             }
           ]
         },
@@ -3295,7 +3281,7 @@
           "periods": [
             {
               "open": "12:00",
-              "close": "20:30"
+              "close": "22:30"
             }
           ]
         }
