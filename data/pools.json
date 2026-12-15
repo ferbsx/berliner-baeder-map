@@ -1,9 +1,8 @@
 {
-  "generatedAt": "2026-12-14T13:26:51.480Z",
+  "generatedAt": "2026-12-15T10:56:16.370Z",
   "source": "https://www.berlinerbaeder.de/oeffnungszeiten-auf-einem-blick/",
   "timezone": "Europe/Berlin",
   "dates": [
-    "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
@@ -16,7 +15,8 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "poolCount": 31,
   "pools": [
@@ -25,15 +25,6 @@
       "name": "Kleine Schwimmhalle Wuhlheide",
       "url": "https://www.berlinerbaeder.de/baeder/detail/kleine-schwimmhalle-wuhlheide/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "09:00",
-              "close": "16:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -135,6 +126,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "10:00",
+              "close": "17:00"
+            }
+          ]
         }
       ]
     },
@@ -143,19 +143,6 @@
       "name": "Kombibad Gropiusstadt - Hallenbad",
       "url": "https://www.berlinerbaeder.de/baeder/detail/kombibad-gropiusstadt-hallenbad/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:15"
-            },
-            {
-              "open": "14:00",
-              "close": "16:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -281,6 +268,15 @@
               "close": "16:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "08:00",
+              "close": "16:00"
+            }
+          ]
         }
       ]
     },
@@ -289,15 +285,6 @@
       "name": "Kombibad Seestraße - Hallenbad",
       "url": "https://www.berlinerbaeder.de/baeder/detail/kombibad-seestrasse-hallenbad/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "12:00",
-              "close": "22:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -399,6 +386,15 @@
               "close": "18:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "12:00",
+              "close": "22:00"
+            }
+          ]
         }
       ]
     },
@@ -407,10 +403,6 @@
       "name": "Kombibad Spandau Süd - Hallenbad",
       "url": "https://www.berlinerbaeder.de/baeder/detail/kombibad-spandau-sued-hallenbad/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": []
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -522,6 +514,15 @@
               "close": "20:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "12:30",
+              "close": "22:00"
+            }
+          ]
         }
       ]
     },
@@ -530,15 +531,6 @@
       "name": "Schwimm- und Sprunghalle im Europasportpark (SSE)",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimm-und-sprunghalle-im-europasportpark-sse/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "22:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -649,6 +641,15 @@
         },
         {
           "date": "2026-12-27",
+          "periods": [
+            {
+              "open": "10:00",
+              "close": "18:00"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
           "periods": [
             {
               "open": "10:00",
@@ -664,15 +665,6 @@
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-allendeviertel/",
       "days": [
         {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "16:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-15",
           "periods": [
             {
@@ -768,6 +760,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "19:30"
+            }
+          ]
         }
       ]
     },
@@ -776,15 +777,6 @@
       "name": "Schwimmhalle Anton-Saefkow-Platz",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-anton-saefkow-platz/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": []
@@ -884,6 +876,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "22:00"
+            }
+          ]
         }
       ]
     },
@@ -892,15 +893,6 @@
       "name": "Schwimmhalle Baumschulenweg",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-baumschulenweg/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -982,6 +974,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "10:00",
+              "close": "17:00"
+            }
+          ]
         }
       ]
     },
@@ -990,15 +991,6 @@
       "name": "Schwimmhalle Buch",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-buch/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "22:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -1104,6 +1096,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "22:00"
+            }
+          ]
         }
       ]
     },
@@ -1112,15 +1113,6 @@
       "name": "Schwimmhalle Ernst-Thälmann-Park",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-ernst-thaelmann-park/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "22:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -1222,6 +1214,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "22:00"
+            }
+          ]
         }
       ]
     },
@@ -1230,15 +1231,6 @@
       "name": "Schwimmhalle Finckensteinallee",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-finckensteinallee/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "14:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -1335,6 +1327,15 @@
               "close": "16:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "18:00"
+            }
+          ]
         }
       ]
     },
@@ -1343,15 +1344,6 @@
       "name": "Schwimmhalle Fischerinsel",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-fischerinsel/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -1448,6 +1440,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "14:00"
+            }
+          ]
         }
       ]
     },
@@ -1456,15 +1457,6 @@
       "name": "Schwimmhalle Helene-Weigel-Platz \"Helmut Behrendt\"",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-helene-weigel-platz-helmut-behrendt/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "22:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -1566,6 +1558,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "10:00",
+              "close": "17:00"
+            }
+          ]
         }
       ]
     },
@@ -1574,15 +1575,6 @@
       "name": "Schwimmhalle Hüttenweg",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-huettenweg/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -1679,6 +1671,10 @@
         {
           "date": "2026-12-27",
           "periods": []
+        },
+        {
+          "date": "2026-12-28",
+          "periods": []
         }
       ]
     },
@@ -1687,15 +1683,6 @@
       "name": "Schwimmhalle Kaulsdorf",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-kaulsdorf/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -1800,6 +1787,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "10:00",
+              "close": "17:00"
+            }
+          ]
         }
       ]
     },
@@ -1808,15 +1804,6 @@
       "name": "Schwimmhalle Kreuzberg",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-kreuzberg/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -1916,6 +1903,15 @@
             {
               "open": "10:00",
               "close": "17:00"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "07:00",
+              "close": "22:00"
             }
           ]
         }
@@ -1927,15 +1923,6 @@
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-sewanstrasse/",
       "days": [
         {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-15",
           "periods": [
             {
@@ -2036,6 +2023,15 @@
             {
               "open": "10:00",
               "close": "17:00"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "14:00"
             }
           ]
         }
@@ -2047,10 +2043,6 @@
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-thomas-mann-strasse/",
       "days": [
         {
-          "date": "2026-12-14",
-          "periods": []
-        },
-        {
           "date": "2026-12-15",
           "periods": [
             {
@@ -2126,6 +2118,10 @@
         {
           "date": "2026-12-27",
           "periods": []
+        },
+        {
+          "date": "2026-12-28",
+          "periods": []
         }
       ]
     },
@@ -2134,19 +2130,6 @@
       "name": "Schwimmhalle Zingster Straße",
       "url": "https://www.berlinerbaeder.de/baeder/detail/schwimmhalle-zingster-strasse/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            },
-            {
-              "open": "16:00",
-              "close": "22:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -2247,6 +2230,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "22:00"
+            }
+          ]
         }
       ]
     },
@@ -2255,10 +2247,6 @@
       "name": "Sport- und Lehrschwimmhalle Schöneberg",
       "url": "https://www.berlinerbaeder.de/baeder/detail/sport-und-lehrschwimmhalle-schoeneberg/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": []
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -2360,6 +2348,10 @@
         {
           "date": "2026-12-27",
           "periods": []
+        },
+        {
+          "date": "2026-12-28",
+          "periods": []
         }
       ]
     },
@@ -2368,15 +2360,6 @@
       "name": "Stadtbad Charlottenburg - Alte Halle",
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-charlottenburg-alte-halle/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "10:00",
-              "close": "15:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -2486,6 +2469,15 @@
               "close": "14:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "10:00",
+              "close": "22:00"
+            }
+          ]
         }
       ]
     },
@@ -2494,10 +2486,6 @@
       "name": "Stadtbad Lankwitz",
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-lankwitz/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": []
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -2612,6 +2600,15 @@
             {
               "open": "10:00",
               "close": "18:30"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "08:00",
+              "close": "22:00"
             }
           ]
         }
@@ -2623,15 +2620,6 @@
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-maerkisches-viertel/",
       "days": [
         {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "22:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-15",
           "periods": [
             {
@@ -2722,6 +2710,15 @@
               "close": "15:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "22:00"
+            }
+          ]
         }
       ]
     },
@@ -2730,19 +2727,6 @@
       "name": "Stadtbad Mitte \"James Simon\"",
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-mitte-james-simon/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            },
-            {
-              "open": "16:00",
-              "close": "22:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -2852,6 +2836,15 @@
               "close": "17:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "14:00",
+              "close": "21:00"
+            }
+          ]
         }
       ]
     },
@@ -2860,15 +2853,6 @@
       "name": "Stadtbad Neukölln",
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-neukoelln/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "12:00",
-              "close": "22:30"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -2978,6 +2962,15 @@
               "close": "22:30"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "12:00",
+              "close": "22:30"
+            }
+          ]
         }
       ]
     },
@@ -2986,15 +2979,6 @@
       "name": "Stadtbad Schöneberg \"Hans Rosenthal\"",
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-schoeneberg-hans-rosenthal/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "08:00",
-              "close": "22:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -3096,6 +3080,15 @@
               "close": "22:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "08:00",
+              "close": "22:00"
+            }
+          ]
         }
       ]
     },
@@ -3104,15 +3097,6 @@
       "name": "Stadtbad Spandau Nord",
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-spandau-nord/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "16:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -3222,6 +3206,15 @@
               "close": "14:00"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "16:00"
+            }
+          ]
         }
       ]
     },
@@ -3230,15 +3223,6 @@
       "name": "Stadtbad Tempelhof",
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-tempelhof/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "10:00",
-              "close": "16:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -3341,6 +3325,15 @@
         {
           "date": "2026-12-27",
           "periods": []
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "10:00",
+              "close": "13:00"
+            }
+          ]
         }
       ]
     },
@@ -3349,15 +3342,6 @@
       "name": "Stadtbad Tiergarten",
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-tiergarten/",
       "days": [
-        {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:30",
-              "close": "08:00"
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "periods": [
@@ -3457,6 +3441,15 @@
             {
               "open": "09:00",
               "close": "17:00"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "16:00"
             }
           ]
         }
@@ -3468,10 +3461,6 @@
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-wilmersdorf-i/",
       "days": [
         {
-          "date": "2026-12-14",
-          "periods": []
-        },
-        {
           "date": "2026-12-15",
           "periods": [
             {
@@ -3590,6 +3579,15 @@
             {
               "open": "10:00",
               "close": "17:00"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "14:30",
+              "close": "22:00"
             }
           ]
         }
@@ -3601,15 +3599,6 @@
       "url": "https://www.berlinerbaeder.de/baeder/detail/stadtbad-wilmersdorf-ii/",
       "days": [
         {
-          "date": "2026-12-14",
-          "periods": [
-            {
-              "open": "06:00",
-              "close": "08:00"
-            }
-          ]
-        },
-        {
           "date": "2026-12-15",
           "periods": [
             {
@@ -3685,6 +3674,15 @@
         {
           "date": "2026-12-27",
           "periods": []
+        },
+        {
+          "date": "2026-12-28",
+          "periods": [
+            {
+              "open": "06:00",
+              "close": "09:00"
+            }
+          ]
         }
       ]
     }
