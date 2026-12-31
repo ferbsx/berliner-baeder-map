@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:23:30.738Z",
+  "generatedAt": "2026-12-31T07:00:56.070Z",
   "source": "https://www.berlinerbaeder.de/oeffnungszeiten-auf-einem-blick/",
   "timezone": "Europe/Berlin",
   "dates": [
@@ -2356,84 +2356,39 @@
         },
         {
           "date": "2027-01-05",
-          "periods": [
-            {
-              "open": "08:00",
-              "close": "22:00"
-            }
-          ]
+          "periods": []
         },
         {
           "date": "2027-01-06",
-          "periods": [
-            {
-              "open": "08:00",
-              "close": "22:00"
-            }
-          ]
+          "periods": []
         },
         {
           "date": "2027-01-07",
-          "periods": [
-            {
-              "open": "08:00",
-              "close": "22:00"
-            }
-          ]
+          "periods": []
         },
         {
           "date": "2027-01-08",
-          "periods": [
-            {
-              "open": "08:00",
-              "close": "22:00"
-            }
-          ]
+          "periods": []
         },
         {
           "date": "2027-01-09",
-          "periods": [
-            {
-              "open": "10:00",
-              "close": "18:30"
-            }
-          ]
+          "periods": []
         },
         {
           "date": "2027-01-10",
-          "periods": [
-            {
-              "open": "10:00",
-              "close": "18:30"
-            }
-          ]
+          "periods": []
         },
         {
           "date": "2027-01-11",
-          "periods": [
-            {
-              "open": "08:00",
-              "close": "22:00"
-            }
-          ]
+          "periods": []
         },
         {
           "date": "2027-01-12",
-          "periods": [
-            {
-              "open": "08:00",
-              "close": "22:00"
-            }
-          ]
+          "periods": []
         },
         {
           "date": "2027-01-13",
-          "periods": [
-            {
-              "open": "08:00",
-              "close": "22:00"
-            }
-          ]
+          "periods": []
         }
       ]
     },
@@ -3141,8 +3096,8 @@
           "date": "2027-01-01",
           "periods": [
             {
-              "open": "09:00",
-              "close": "18:00"
+              "open": "06:30",
+              "close": "22:00"
             }
           ]
         },
@@ -3166,43 +3121,93 @@
         },
         {
           "date": "2027-01-04",
-          "periods": []
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "08:00"
+            }
+          ]
         },
         {
           "date": "2027-01-05",
-          "periods": []
+          "periods": [
+            {
+              "open": "08:00",
+              "close": "22:00"
+            }
+          ]
         },
         {
           "date": "2027-01-06",
-          "periods": []
+          "periods": [
+            {
+              "open": "10:00",
+              "close": "22:00"
+            }
+          ]
         },
         {
           "date": "2027-01-07",
-          "periods": []
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "08:00"
+            }
+          ]
         },
         {
           "date": "2027-01-08",
-          "periods": []
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "22:00"
+            }
+          ]
         },
         {
           "date": "2027-01-09",
-          "periods": []
+          "periods": [
+            {
+              "open": "09:00",
+              "close": "18:00"
+            }
+          ]
         },
         {
           "date": "2027-01-10",
-          "periods": []
+          "periods": [
+            {
+              "open": "09:00",
+              "close": "18:00"
+            }
+          ]
         },
         {
           "date": "2027-01-11",
-          "periods": []
+          "periods": [
+            {
+              "open": "06:30",
+              "close": "08:00"
+            }
+          ]
         },
         {
           "date": "2027-01-12",
-          "periods": []
+          "periods": [
+            {
+              "open": "08:00",
+              "close": "22:00"
+            }
+          ]
         },
         {
           "date": "2027-01-13",
-          "periods": []
+          "periods": [
+            {
+              "open": "10:00",
+              "close": "22:00"
+            }
+          ]
         }
       ]
     },
